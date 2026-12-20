@@ -6,6 +6,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: Food-Note
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -19,5 +22,5 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: FoodNote-debug-apk
-          path: app/build/outputs/apk/debug/*.apk
+          path: FoodNote/app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
