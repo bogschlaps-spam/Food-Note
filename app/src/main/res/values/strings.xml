@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Food Note</string>
+
+    <!-- Catégories -->
+    <string name="cat_plat">Plat</string>
+    <string name="cat_fast_food">Fast-food</string>
+    <string name="cat_boisson">Boisson</string>
+    <string name="cat_dessert">Dessert</string>
+    <string name="cat_snack">Snack</string>
+    <string name="cat_autre">Autre</string>
+
+    <!-- Liste -->
+    <string name="search_hint">Rechercher un aliment</string>
+    <string name="filter_all">Tout</string>
+    <string name="add">Ajouter</string>
+    <string name="clear">Effacer</string>
+    <string name="empty_title">Ton catalogue est vide</string>
+    <string name="empty_body">Ajoute le premier aliment que tu as découvert.</string>
+    <string name="no_results_title">Aucun résultat</string>
+    <string name="no_results_body">Essaie un autre mot ou une autre catégorie.</string>
+
+    <!-- Détail -->
+    <string name="back">Retour</string>
+    <string name="edit">Modifier</string>
+    <string name="delete">Supprimer</string>
+    <string name="delete_title">Supprimer cet aliment ?</string>
+    <string name="delete_body">Cette fiche sera définitivement supprimée.</string>
+    <string name="added_on">Ajouté le %1$s</string>
+    <string name="no_description">Aucune description</string>
+
+    <!-- Formulaire -->
+    <string name="new_food">Nouvel aliment</string>
+    <string name="edit_food">Modifier la fiche</string>
+    <string name="close">Fermer</string>
+    <string name="field_name">Nom</string>
+    <string name="field_name_required">Le nom est obligatoire</string>
+    <string name="field_description">Description (facultatif)</string>
+    <string name="field_category">Catégorie</string>
+    <string name="save">Enregistrer</string>
+    <string name="photo_add">Ajouter une photo</string>
+    <string name="photo_change">Changer la photo</string>
+    <string name="photo_choose_title">Photo</string>
+    <string name="photo_gallery">Choisir dans la galerie</string>
+    <string name="photo_camera">Prendre une photo</string>
+    <string name="photo_remove">Retirer la photo</string>
+    <string name="cancel">Annuler</string>
+    <string name="discard_title">Abandonner les modifications ?</string>
+    <string name="discard_body">Ce que tu as saisi ne sera pas enregistré.</string>
+    <string name="discard">Abandonner</string>
+    <string name="keep_editing">Continuer</string>
+
+    <!-- Erreurs -->
+    <string name="error_image">Impossible de charger cette image.</string>
+    <string name="error_save">Échec de l\'enregistrement. Réessaie.</string>
+    <string name="error_delete">Impossible de supprimer. Réessaie.</string>
+    <string name="error_no_camera">Aucune application appareil photo disponible.</string>
+</resources>
