@@ -13,8 +13,8 @@ android {
         applicationId = "com.foodnote.app"
         minSdk = 24
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "1.0.0"
     }
 
     buildTypes {
@@ -56,4 +56,7 @@ dependencies {
 
     implementation("io.coil-kt:coil-compose:2.7.0")
     implementation("androidx.exifinterface:exifinterface:1.3.7")
+
+    // Carte OpenStreetMap gratuite, sans clé d'API.
+    implementation("org.osmdroid:osmdroid-android:6.1.20")
 }

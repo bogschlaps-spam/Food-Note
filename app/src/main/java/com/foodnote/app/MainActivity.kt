@@ -6,6 +6,7 @@ import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import com.foodnote.app.data.LocationHelper
 import com.foodnote.app.ui.AppNavigation
 import com.foodnote.app.ui.theme.FoodNoteTheme
 
@@ -22,5 +23,11 @@ class MainActivity : ComponentActivity() {
                 AppNavigation()
             }
         }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        // Si la permission de localisation est déjà accordée, on rafraîchit la position.
+        LocationHelper.refreshIfPermitted(this)
     }
 }

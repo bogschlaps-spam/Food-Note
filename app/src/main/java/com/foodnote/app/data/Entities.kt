@@ -15,19 +15,24 @@ data class Food(
     val description: String = "",
     val imagePath: String? = null,
     val createdAt: Long = System.currentTimeMillis(),
+    val favorite: Boolean = false,
 )
 
-/** Un point de vente (utilisé à partir de l'étape 2). */
+/** Un point de vente. L'emplacement est facultatif. */
 @Entity(tableName = "places")
 data class Place(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,
     val name: String,
+    val address: String = "",
     val latitude: Double? = null,
     val longitude: Double? = null,
     val createdAt: Long = System.currentTimeMillis(),
 )
 
-/** Un aliment vendu à un point de vente à un prix donné, à une date (historique des prix). */
+/**
+ * Un relevé de prix : [quantity] plat(s) vendu(s) [price] FCFA à un point de vente, à une date.
+ * Chaque mise à jour crée un nouveau relevé, ce qui constitue l'historique des prix.
+ */
 @Entity(
     tableName = "offers",
     foreignKeys = [
@@ -50,6 +55,7 @@ data class Offer(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,
     val foodId: Long,
     val placeId: Long,
+    val quantity: Int = 1,
     val price: Double,
     val note: String = "",
     val recordedAt: Long = System.currentTimeMillis(),
